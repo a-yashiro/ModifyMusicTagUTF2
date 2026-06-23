@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modify-music-tag-utf2"
+version = "0.1.0"
+description = "CLI tool to normalize mp3 ID3 text tags to UTF-16"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mutagen>=1.47.0",
+]
+
+[project.scripts]
+modify-music-tag-utf2 = "modify_music_tag_utf2.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

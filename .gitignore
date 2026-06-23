@@ -1,0 +1,5 @@
+*.exe
+*.dll
+Test/*
+!test_pretask.bat
+Test_origin
